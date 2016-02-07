@@ -1,5 +1,3 @@
-# Configuring MarkLogic + FluentD + Elastic Search + Kibana
-
 This article provides an overview of using Fluentd and MarkLogic using various logging strategies.  This does not cover all aspects of using Fluentd which can be found on the [fluentd website](http://fluentd.org)
 
 # Prerequisites
