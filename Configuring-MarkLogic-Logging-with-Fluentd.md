@@ -52,7 +52,7 @@ Now in your td-agent.conf add the following entry and ensure you forwarding port
   tag marklogic.errorlog
 </source>
 ```
-
+In some *nix platforms the logging level is not present in syslog entries.  You can find more information for adding it [here](http://askubuntu.com/questions/79684/syslog-not-showing-log-levels-in-messages)
 ### Configuring MarkLogic Audit Logging
 
 MarkLogic Audit Log routes system events based configuration through the admin console to the `AuditLog.txt` file similar to other files.  To configure which events are processed refer to MarkLogic Documentation found here [Configuring Auditing for a Group](http://docs.marklogic.com/guide/admin/auditing#id_pgfId-1057904).  
